@@ -12,7 +12,7 @@ export default function Footer() {
             
             <div className="flex space-x-6">
               <a 
-                href="https://github.com/swapnilparicha/SocioGram" 
+                href="https://www.linkedin.com/in/shantanu-sharma-226a8b2a3/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-gray-300 hover:text-white transition-colors transform hover:scale-110"
@@ -20,7 +20,7 @@ export default function Footer() {
                 <FaGithub size={24} />
               </a>
               <a 
-                href="https://www.linkedin.com/in/swapnil-paricha/" 
+                href="https://github.com/Shantanu030/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-gray-300 hover:text-white transition-colors transform hover:scale-110"
